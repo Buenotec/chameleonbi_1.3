@@ -1,0 +1,56 @@
+{
+  "name": "CHAMELEON BI",
+  "short_name": "CHAMELEON BI",
+  "description": "Uma plataforma camaleônica (white-label) com inteligência de alto nível para tomar decisões e gerar insights.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#020617",
+  "theme_color": "#0ea5e9",
+  "prefer_related_applications": false,
+  "categories": ["business", "productivity", "finance"],
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1150/1150592.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1150/1150592.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/192/1150/1150592.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/192/1150/1150592.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Dashboard",
+      "short_name": "Dashboard",
+      "description": "Ir direto para o Dashboard de Relatórios",
+      "url": "/#/dashboard",
+      "icons": [{ "src": "https://cdn-icons-png.flaticon.com/512/1150/1150592.png", "sizes": "512x512" }]
+    },
+    {
+      "name": "Hub de Projetos",
+      "short_name": "Hub",
+      "description": "Acessar o Hub de Projetos",
+      "url": "/#/hub",
+      "icons": [{ "src": "https://cdn-icons-png.flaticon.com/512/1150/1150592.png", "sizes": "512x512" }]
+    }
+  ]
+}

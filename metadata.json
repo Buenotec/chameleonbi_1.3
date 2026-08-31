@@ -1,0 +1,11 @@
+{
+  "name": "ChameleonBI_1.3",
+  "description": "A premium multi-tenant SaaS platform for Power BI Embedded and Public link management, featuring governance, white-labeling, and AI-driven insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
